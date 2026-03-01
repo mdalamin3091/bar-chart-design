@@ -3,14 +3,10 @@ import { FC } from 'react';
 // internal imports
 import { legendDataType } from '@/types'
 
-interface PropsType {
-    legendData: legendDataType[]
-}
-
 const ChartHeader: FC<PropsType> = ({ legendData }) => {
     return (
         <div className="flex items-center justify-between mb-4 gap-2 flex-wrap">
-            {legendData.map((dt) => (
+            {legendData((dt) => (
                 <div
                     key={dt.id}
                     className="px-3 py-2 border border-gray-100 rounded-lg basis-[40%] md:basis-auto"
